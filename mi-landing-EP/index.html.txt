@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Crabs Corporation – THREE: Versioned, Dubbed & Remixed</title>
+
+  <!-- Tipografía similar a la del press kit -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: url('img/fondo-presskit.png') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      color: white;
+      text-align: center;
+      scroll-behavior: smooth;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px 30px;
+      margin-top: 10vh;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+      max-width: 600px;
+      width: 90%;
+    }
+
+    h1 {
+      font-weight: 700;
+      font-size: 1.8rem;
+      margin-bottom: 0.5em;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      font-weight: 300;
+      font-size: 1rem;
+      margin-bottom: 2em;
+      letter-spacing: 0.5px;
+    }
+
+    .platforms {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 2em;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-decoration: none;
+      color: white;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 12px 24px;
+      border-radius: 40px;
+      transition: all 0.3s ease;
+      font-weight: 400;
+      width: 80%;
+      max-width: 280px;
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .icon-circle {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-circle img {
+      width: 16px;
+      height: 16px;
+      filter: brightness(0) invert(1);
+    }
+
+    .presskits {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 1em;
+    }
+
+    .presskits a {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    footer {
+      margin: 50px 0;
+      font-size: 0.8rem;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 600px) {
+      .btn {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="glass-card">
+    <img src="img/portada-small.png" alt="Portada del EP" style="width:100%; border-radius:15px; margin-bottom:20px;" />
+
+    <h1>THREE: VERSIONED, DUBBED & REMIXED</h1>
+    <h2>Disponible en todas las plataformas digitales.</h2>
+
+    <div class="platforms">
+      <a href="https://open.spotify.com/intl-es/album/16wqo7SJtkhMMW396MBVLc?si=h2OdXQ2STjemiQ95Apd-9w" target="_blank" class="btn">
+        <div class="icon-circle"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/spotify.svg" alt="Spotify" /></div>
+        Escuchar en Spotify
+      </a>
+      <a href="https://music.apple.com/ar/album/three-versioned-dubbed-and-remixed-feat-stefanie-ringes-ep/1843867314" target="_blank" class="btn">
+        <div class="icon-circle"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/applemusic.svg" alt="Apple Music" /></div>
+        Escuchar en Apple Music
+      </a>
+      <a href="https://link.deezer.com/s/31mfE0uUeN9EmzRVp2IUF" target="_blank" class="btn">
+        <div class="icon-circle"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/deezer.svg" alt="Deezer" /></div>
+        Escuchar en Deezer
+      </a>
+      <a href="https://music.youtube.com/playlist?list=OLAK5uy_n3w_87wa_IoGhicNiPmzUr8akPM3di220" target="_blank" class="btn">
+        <div class="icon-circle"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtubemusic.svg" alt="YouTube Music" /></div>
+        Escuchar en YouTube Music
+      </a>
+      <a href="https://music.youtube.com/playlist?list=OLAK5uy_n3w_87wa_IoGhicNiPmzUr8akPM3di220" target="_blank" class="btn">
+        <div class="icon-circle"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube" /></div>
+        Ver en YouTube
+      </a>
+    </div>
+
+    <div class="presskits">
+      <a href="press-kits/presskit_es.pdf" target="_blank" class="btn">📄 Press Kit (ES)</a>
+      <a href="press-kits/presskit_en.pdf" target="_blank" class="btn">📄 Press Kit (EN)</a>
+    </div>
+
+  </div>
+
+  <footer>
+    © The Crabs Corporation 2025
+  </footer>
+</body>
+</html>
